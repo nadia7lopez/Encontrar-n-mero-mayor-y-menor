@@ -1,4 +1,4 @@
-# Encontrar-n-mero-mayor-y-menor
+# Encontrar-nUmero-mayor-y-menor
 def num_mayor_menor():
     
     numeros = []
